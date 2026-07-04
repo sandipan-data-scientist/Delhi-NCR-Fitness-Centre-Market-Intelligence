@@ -1,0 +1,30 @@
+# --- Stage 1: Scraping ---
+playwright==1.44.0
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# --- Core data handling (all stages) ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Stage 3: Geocoding ---
+geopy==2.4.1
+
+# --- Stage 4: Geospatial analysis ---
+h3==4.1.0
+folium==0.16.0
+
+# --- Stage 4: Statistics ---
+scipy==1.13.1
+
+# --- Visualization ---
+plotly==5.22.0
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# --- Notebook environment ---
+jupyter==1.0.0
+ipykernel==6.29.4
+
+# Post-install step required for Playwright
+playwright install chromium
